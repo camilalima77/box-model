@@ -1,0 +1,34 @@
+*
+{ 
+
+}
+#caixa-padrao{
+    
+    border: 10px solid rgb(0, 0, 0);
+    height: 55px;
+    width: 152px;
+    padding: 15px;
+    background-color: rgb(113, 81, 120);
+    margin-bottom: 50px;
+    
+    
+}
+#caixa-moderna
+{
+    border: 10px solid black;
+    height: 100px;
+    width: 200px;
+    padding: 20px;
+    background-color: rgb(108, 33, 12);
+    margin-bottom: 50px;
+    box-sizing: border-box;
+}
+#meu-card{
+    border: 5px solid black;
+    height:100px;
+    width: 300px ;
+    padding: 15px;
+    background-color: pink;
+    margin-bottom: 50px;
+    box-sizing: border-box;
+}
